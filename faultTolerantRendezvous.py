@@ -82,7 +82,7 @@ while t < 100:
     plot_point_set(p_fault_free, color='b')  # fault-free robots are plotted in blue
     plot_point_set([p_fault_free[4],p_fault_free[8]], color='yellow')  # fault-free robots are plotted in blue
     plt.pause(1)
-    plt.savefig('./result/faultTolerantRendezvous/%s%d.eps' % (method, t))
+    plt.savefig('./result/faultTolerantRendezvous/%s%d.pdf' % (method, t))
     # end = input('Press enter to end the program.')
     t += 1
     print("iteration %d" % t)
@@ -138,7 +138,7 @@ plt.xticks(fontsize=15)
 plt.yticks(fontsize=15)
 ax.xaxis.set_major_locator(MaxNLocator(integer=True))
 plt.tight_layout()
-plt.savefig('./result/faultTolerantRendezvous/diff_nf_%s.eps' % (method))
+plt.savefig('./result/faultTolerantRendezvous/diff_nf_%s.pdf' % (method))
 #plt.show()
 
 plt.figure(figsize=(5, 9))
@@ -166,7 +166,7 @@ plt.yticks(fontsize=15)
 ax.xaxis.set_major_locator(MaxNLocator(integer=True))
 
 plt.tight_layout()
-plt.savefig('./result/faultTolerantRendezvous/positionChange_%s.eps' % (method))
+plt.savefig('./result/faultTolerantRendezvous/positionChange_%s.pdf' % (method))
 #plt.show()
 
 print("Total time used: %.2f s" % (time.time() - start_time))

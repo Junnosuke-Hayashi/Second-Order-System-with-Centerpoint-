@@ -1,6 +1,5 @@
 from shapely.geometry import Point
 
-
 class OsciallateFaultyRobot:
 
     def __init__(self, pos):
